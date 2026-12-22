@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-Dokuz Eylül Üniversitesi bilgisayar mühendisliği derslerimin ödevleri. Her ders klasöründe ayrı bir README ve ödev metinleri var.
+Dokuz Eylül Üniversitesi bilgisayar mühendisliği derslerimin ödevleri. Her ders klasöründe ayrı bir README var; CME2210 dışındakilerde ödev metinleri de duruyor.
 
 | Ders | Dil | İçinde ne var |
 |---|---|---|

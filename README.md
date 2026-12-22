@@ -2,7 +2,7 @@
 
 [Türkçe](README.tr.md)
 
-Coursework from my computer engineering degree at Dokuz Eylül University. Each course folder has its own README and the assignment texts.
+Coursework from my computer engineering degree at Dokuz Eylül University. Each course folder has its own README; all but CME2210 also have the assignment texts.
 
 | Course | Language | What is inside |
 |---|---|---|
